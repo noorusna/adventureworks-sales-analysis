@@ -9,12 +9,13 @@ The project consists of three interactive dashboards designed to provide executi
 
 ## Interactive Dashboard
 
-[View the Full Tableau Dashboard] https://public.tableau.com/views/AdventureWorksSalesAnalysis_17986128235730/ProductPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
+[View the Interactive Tableau Dashboard](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)
 
 ## Tools and Technologies
 
 - Tableau
 - AdventureWorks dataset
+- Data modeling
 - Data visualization
 - Business intelligence
 - Data analysis
@@ -29,9 +30,11 @@ The project consists of three interactive dashboards designed to provide executi
 - Segment customers based on purchasing behavior.
 - Compare sales performance across geographic markets.
 
+---
+
 ## Dashboard 1: Executive Sales Overview
 
-![Executive Sales Overview](Sales Overview.png)
+[![Executive Sales Overview](Sales%20Overview.png)](Sales%20Overview.png)
 
 This dashboard provides a high-level overview of business performance, historical revenue trends, and projected future sales.
 
@@ -53,9 +56,11 @@ This dashboard provides a high-level overview of business performance, historica
 - Latest month-over-month revenue growth was 3.31%.
 - Revenue demonstrated an overall upward trend throughout the analyzed period.
 
+---
+
 ## Dashboard 2: Product Performance Analysis
 
-![Product Performance](Product Performance.png)
+[![Product Performance](Product%20Performance.png)](Product%20Performance.png)
 
 This dashboard evaluates product performance based on revenue, gross profit, and profitability.
 
@@ -73,15 +78,17 @@ This dashboard evaluates product performance based on revenue, gross profit, and
 - Overall gross profit margin was 41.97%.
 - Bikes generated approximately $9.73 million in gross profit.
 - Approximately 27.69% of products accounted for 80% of total revenue.
-- Products were classified into four performance groups:
+- Products were classified into four performance groups based on revenue and gross profit margin benchmarks:
   - Top Performers
   - Growth Potential
   - Improve Margin
   - Underperformers
 
+---
+
 ## Dashboard 3: Customer & Geographic Performance
 
-![Customer and Geographic Performance](Customer and Geographic Performance.png)
+[![Customer and Geographic Performance](Customer%20and%20Geographic%20Performance.png)](Customer%20and%20Geographic%20Performance.png)
 
 This dashboard identifies valuable customer segments and evaluates performance across geographic markets.
 
@@ -102,24 +109,29 @@ This dashboard identifies valuable customer segments and evaluates performance a
 - High-value customers generated $23.14 million in revenue, representing approximately 93% of total revenue.
 - The United States generated approximately $3.36 million in gross profit.
 
+---
+
 ## Technical Skills Demonstrated
 
-- Data modeling and table relationships
-- Calculated fields
-- FIXED Level of Detail (LOD) expressions
-- Parameters and dynamic measures
-- IF and CASE statements
-- Table calculations
-- WINDOW_AVG, WINDOW_MIN, and WINDOW_MAX
-- LOOKUP and RUNNING_SUM
-- Moving averages
-- MoM and YoY growth calculations
-- Time-series forecasting
-- Pareto analysis
-- Dual-axis charts
-- Scatter plots and reference lines
-- Customer segmentation
-- Dynamic tooltips and dashboard filters
+| Skill | Application |
+| --- | --- |
+| Data Modeling | Relationships between sales, customers, products, dates, and territories |
+| Calculated Fields | Revenue, gross profit, profit margin, and business KPIs |
+| LOD Expressions | Customer-level spending calculations |
+| Parameters | Dynamic measures, dimensions, and growth period selection |
+| IF and CASE Statements | Dynamic calculations and performance classification |
+| Table Calculations | Window functions, running totals, ranking, and LOOKUP |
+| Time-Series Analysis | Monthly trends and moving averages |
+| Growth Analysis | Month-over-month and year-over-year revenue growth |
+| Forecasting | Six-month revenue forecast |
+| Pareto Analysis | Product revenue concentration |
+| Reference Lines | Average revenue and profit margin benchmarks |
+| Dual-Axis Charts | Combining multiple measures within a visualization |
+| Customer Segmentation | Customer classification based on total spending |
+| Geographic Analysis | Revenue and profitability across countries |
+| Dashboard Design | KPI cards, interactive filters, parameters, and dynamic tooltips |
+
+---
 
 ## Business Recommendations
 
@@ -134,6 +146,9 @@ This dashboard identifies valuable customer segments and evaluates performance a
 
 This project demonstrates the application of business intelligence and analytical techniques to transform raw sales data into actionable business insights through interactive Tableau dashboards.
 
+The analysis combines descriptive analytics, customer segmentation, profitability analysis, and predictive forecasting to support strategic business decisions.
+
 ## Author
 
 Noorusna Azizi
+
