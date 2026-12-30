@@ -31,7 +31,7 @@ The project consists of three interactive dashboards designed to provide executi
 
 ## Dashboard 1: Executive Sales Overview
 
-![Executive Sales Overview](executive-sales-overview.png)
+![Executive Sales Overview](Sales Overview.png)
 
 This dashboard provides a high-level overview of business performance, historical revenue trends, and projected future sales.
 
@@ -55,7 +55,7 @@ This dashboard provides a high-level overview of business performance, historica
 
 ## Dashboard 2: Product Performance Analysis
 
-![Product Performance](product-performance.png)
+![Product Performance](Product Performance.png)
 
 This dashboard evaluates product performance based on revenue, gross profit, and profitability.
 
@@ -81,7 +81,7 @@ This dashboard evaluates product performance based on revenue, gross profit, and
 
 ## Dashboard 3: Customer & Geographic Performance
 
-![Customer and Geographic Performance](customer-geographic-performance.png)
+![Customer and Geographic Performance](Customer and Geographic Performance.png)
 
 This dashboard identifies valuable customer segments and evaluates performance across geographic markets.
 
