@@ -9,7 +9,7 @@ The project consists of three interactive dashboards designed to provide executi
 
 ## Interactive Dashboard
 
-[View the Interactive Tableau Dashboard](PASTE_YOUR_TABLEAU_PUBLIC_LINK_HERE)
+[View the Interactive Tableau Dashboard] https://public.tableau.com/views/AdventureWorksSalesAnalysis_17986128235730/ProductPerformance?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 ## Tools and Technologies
 
